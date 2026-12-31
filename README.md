@@ -1,6 +1,6 @@
 # Samurai Tonfa for Nioh 3 · 仁王 3 武士旋棍
 
-[**Download the latest release · 下载最新版本**](https://github.com/aa619901554-ctrl/Nioh3-Samurai-Tonfa/releases/latest)
+[**Download the latest release · 下载最新版本**](https://github.com/KARNA-CTRL/Nioh3-Samurai-Tonfa/releases/latest)
 
 Windows x64 · Offline single-player · English / 简体中文
 
